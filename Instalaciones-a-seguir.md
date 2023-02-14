@@ -3,4 +3,4 @@ Pasos a seguir
 2. Instalar las dependencias
 
 
-[Home](https://github.com/tererazo/avengers.wiki.git)
+[Home](Home)
